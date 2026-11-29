@@ -1,209 +1,612 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Cómo utilizar la Inteligencia Artificial para aumentar la productividad de tu negocio en 2026</title>
-<link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cómo utilizar la IA para aumentar la productividad de tu negocio | IA Emprende</title>
+    <meta name="description" content="Aprende a aplicar inteligencia artificial en marketing, ventas, atención al cliente y administración. Incluye herramientas, un flujo de trabajo, prompts y un plan de implementación." />
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="IA Emprende">
+    <meta name="theme-color" content="#101827">
+    <link rel="canonical" href="https://johnnyxavier1995-sketch.github.io/ia-emprende/articulo-productividad-ia.html">
+
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Cómo utilizar la IA para aumentar la productividad de tu negocio">
+    <meta property="og:description" content="Guía práctica para elegir tareas, herramientas y procesos de IA que ayuden a trabajar mejor en un negocio.">
+    <meta property="og:url" content="https://johnnyxavier1995-sketch.github.io/ia-emprende/articulo-productividad-ia.html">
+    <meta property="og:site_name" content="IA Emprende">
+    <meta property="og:image" content="https://johnnyxavier1995-sketch.github.io/ia-emprende/img/productividad-portada.webp">
+    <meta property="og:image:alt" content="Espacio de trabajo moderno con portátil que muestra un panel de inteligencia artificial y productividad">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "Cómo utilizar la IA para aumentar la productividad de tu negocio",
+      "description": "Guía práctica para aplicar inteligencia artificial en marketing, ventas, atención al cliente y administración, con herramientas, un flujo de trabajo y un plan de implementación.",
+      "image": "https://johnnyxavier1995-sketch.github.io/ia-emprende/img/productividad-portada.webp",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://johnnyxavier1995-sketch.github.io/ia-emprende/articulo-productividad-ia.html"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "IA Emprende"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "IA Emprende"
+      },
+      "dateModified": "2026-11-29",
+      "inLanguage": "es",
+      "articleSection": "Productividad y automatización"
+    }
+    </script>
+
+    <style>
+        .pr-page, .pr-page * { box-sizing: border-box; }
+        .pr-page {
+            margin: 0;
+            color: #1b2d45;
+            background: #f4f7fb;
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.7;
+        }
+        .pr-container { width: min(1160px, 92%); margin: 0 auto; }
+
+        /* Cabecera y navegación */
+        .pr-header { background: #101827; padding: 14px 0; }
+        .pr-header-inner {
+            width: min(1160px, 92%); margin: auto;
+            display: flex; align-items: center; justify-content: space-between; gap: 24px;
+        }
+        .pr-logo img { display: block; width: 145px; height: auto; }
+        .pr-nav ul {
+            display: flex; flex-wrap: wrap; align-items: center; gap: 19px;
+            list-style: none; padding: 0; margin: 0;
+        }
+        .pr-nav a { color: #e8eef7; text-decoration: none; font-size: 14px; }
+        .pr-nav a:hover, .pr-nav a[aria-current="page"] { color: #63ddc7; }
+
+        /* Portada */
+        .pr-hero {
+            position: relative; min-height: 390px; overflow: hidden;
+            display: flex; align-items: center; background: #101d30; color: #fff;
+        }
+        .pr-hero-image {
+            position: absolute; inset: 0; width: 100%; height: 100%;
+            object-fit: cover; object-position: center 53%;
+        }
+        .pr-hero::after {
+            content: ""; position: absolute; inset: 0;
+            background: linear-gradient(90deg, rgba(9,21,37,.97) 0%, rgba(9,21,37,.88) 35%, rgba(9,21,37,.40) 67%, rgba(9,21,37,.12) 100%);
+        }
+        .pr-hero-content { position: relative; z-index: 1; width: min(1160px, 92%); margin: auto; padding: 58px 0; }
+        .pr-kicker { display: inline-block; color: #72e4d0; font-size: 12px; font-weight: 800; letter-spacing: 1.8px; text-transform: uppercase; }
+        .pr-hero h1 { color: #fff; max-width: 680px; margin: 14px 0 14px; font-size: clamp(34px, 5vw, 52px); line-height: 1.12; }
+        .pr-hero p { max-width: 610px; color: #e0e9f4; font-size: 17px; margin: 0; }
+        .pr-meta { display: flex; flex-wrap: wrap; gap: 12px 22px; margin-top: 21px; color: #d3dfec; font-size: 13px; }
+        .pr-meta span { display: inline-flex; align-items: center; gap: 7px; }
+        .pr-breadcrumb { font-size: 12px; color: #c7d7e8; margin-bottom: 13px; }
+        .pr-breadcrumb a { color: #d8e7f5; text-decoration: none; }
+
+        /* Cuerpo principal */
+        .pr-layout { display: grid; grid-template-columns: minmax(0, 1fr) 290px; gap: 28px; padding: 38px 0 70px; align-items: start; }
+        .pr-article {
+            min-width: 0; background: #fff; border: 1px solid #e4eaf2;
+            border-radius: 17px; padding: clamp(22px, 4vw, 40px);
+            box-shadow: 0 8px 28px rgba(23,45,75,.045);
+        }
+        .pr-article p { color: #53657b; margin: 0 0 16px; }
+        .pr-article h2 { color: #183653; font-size: clamp(23px, 3vw, 29px); line-height: 1.3; margin: 38px 0 13px; scroll-margin-top: 20px; }
+        .pr-article h3 { color: #1c4663; font-size: 18px; line-height: 1.4; margin: 21px 0 8px; }
+        .pr-article a { color: #087e79; font-weight: 700; }
+        .pr-intro { font-size: 17px; color: #324a63 !important; }
+        .pr-summary {
+            margin: 22px 0; padding: 20px 22px; border-left: 5px solid #24ad9b;
+            border-radius: 10px; background: linear-gradient(110deg, #e8f8f5, #eef5fc);
+        }
+        .pr-summary p { margin: 0; color: #29485b; }
+        .pr-summary strong { color: #176f6d; }
+        .pr-toc { background: #f0f5fb; border: 1px solid #dfe8f2; border-radius: 13px; padding: 22px 24px; margin: 26px 0 30px; }
+        .pr-toc h2 { font-size: 19px; margin: 0 0 10px; color: #183653; }
+        .pr-toc ol { margin: 0; padding-left: 22px; }
+        .pr-toc li { padding: 3px 0; color: #526a82; }
+        .pr-toc a { font-weight: 500; text-decoration: none; }
+        .pr-toc a:hover { text-decoration: underline; }
+
+        /* Beneficios */
+        .pr-benefits { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 11px; margin: 20px 0 26px; }
+        .pr-benefit { background: #f0f7fb; border: 1px solid #e3edf4; border-radius: 12px; padding: 16px 10px; text-align: center; }
+        .pr-benefit .pr-icon { display: block; font-size: 28px; margin-bottom: 5px; }
+        .pr-benefit strong { display: block; color: #1d5267; font-size: 13px; line-height: 1.35; }
+        .pr-benefit small { display: block; color: #718096; font-size: 11px; line-height: 1.4; margin-top: 5px; }
+
+        /* Áreas de aplicación */
+        .pr-use-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px; margin: 19px 0 24px; }
+        .pr-use-card { border: 1px solid #e2eaf1; border-radius: 12px; padding: 17px; background: #fff; }
+        .pr-use-card .pr-use-icon { font-size: 25px; }
+        .pr-use-card h3 { margin: 7px 0 7px; font-size: 16px; }
+        .pr-use-card p { font-size: 13px; margin: 0; }
+
+        /* Herramientas */
+        .pr-tools { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px; margin: 20px 0 24px; }
+        .pr-tool { border: 1px solid #e2eaf1; border-radius: 12px; padding: 17px; background: #fff; }
+        .pr-tool-head { display: flex; gap: 11px; align-items: center; margin-bottom: 8px; }
+        .pr-tool-icon { flex: 0 0 39px; height: 39px; display: grid; place-items: center; border-radius: 10px; background: #e7f5f5; font-size: 21px; }
+        .pr-tool h3 { margin: 0; font-size: 16px; }
+        .pr-tool p { font-size: 13px; margin: 0 0 9px; }
+        .pr-tool small { display: block; color: #728196; font-size: 11px; line-height: 1.45; }
+        .pr-tool a { font-size: 12px; text-decoration: none; }
+        .pr-plan-note { padding: 14px 16px; border-radius: 10px; background: #fff7e8; border: 1px solid #f2dfb8; color: #775c2e; font-size: 13px; }
+
+        /* Flujo de trabajo */
+        .pr-workflow { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 9px; margin: 23px 0; align-items: stretch; }
+        .pr-flow-step { background: #eff8f6; border: 1px solid #d8eee8; border-radius: 11px; padding: 14px 9px; text-align: center; position: relative; }
+        .pr-flow-step b { display: grid; place-items: center; width: 30px; height: 30px; margin: 0 auto 7px; border-radius: 50%; background: #159b8e; color: white; }
+        .pr-flow-step strong { display: block; color: #20546a; font-size: 12px; line-height: 1.35; }
+        .pr-flow-step span { display: block; color: #718096; font-size: 11px; line-height: 1.35; margin-top: 5px; }
+
+        /* Ejemplo */
+        .pr-case { display: grid; grid-template-columns: .95fr 1.05fr; gap: 18px; align-items: center; margin: 22px 0 25px; }
+        .pr-case img { width: 100%; min-height: 220px; height: 100%; max-height: 270px; object-fit: cover; border-radius: 12px; display: block; }
+        .pr-case-copy p { font-size: 14px; }
+        .pr-case-list { padding-left: 20px; margin: 10px 0 0; }
+        .pr-case-list li { color: #53657b; font-size: 13px; padding: 4px 0; }
+        .pr-callout { margin: 16px 0; padding: 17px 19px; background: linear-gradient(110deg, #e8f8f5, #eef5fc); border: 1px solid #d9eee9; border-radius: 11px; }
+        .pr-callout strong { color: #176f6d; }
+        .pr-callout p { margin: 0; font-size: 14px; }
+
+        /* Tabla */
+        .pr-table-wrap { overflow-x: auto; margin: 18px 0 25px; border: 1px solid #dce5ed; border-radius: 10px; }
+        .pr-table { width: 100%; border-collapse: collapse; min-width: 590px; font-size: 13px; }
+        .pr-table th { background: #183b57; color: #fff; padding: 12px; text-align: left; }
+        .pr-table td { padding: 11px 12px; border-top: 1px solid #e6ecf2; color: #53657b; vertical-align: top; }
+        .pr-table tr:nth-child(even) td { background: #f5f8fb; }
+
+        /* Prompt para copiar */
+        .pr-prompt { margin: 22px 0; padding: 20px; background: #142a40; border-radius: 12px; color: #e7f1fb; }
+        .pr-prompt-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 11px; }
+        .pr-prompt-head strong { color: #72e4d0; }
+        .pr-copy-btn { border: 0; border-radius: 7px; padding: 9px 13px; background: #68dec8; color: #123449; font-weight: 700; cursor: pointer; }
+        .pr-copy-btn:hover { background: #8debd9; }
+        .pr-prompt pre { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; font: 13px/1.6 Consolas, monospace; color: #e5eef9; }
+        .pr-copy-status { display: block; min-height: 18px; margin-top: 8px; color: #a9e9dc; font-size: 12px; }
+
+        /* Medición y seguridad */
+        .pr-checklist { list-style: none; padding: 0; margin: 16px 0; }
+        .pr-checklist li { position: relative; padding: 8px 0 8px 30px; color: #53657b; border-bottom: 1px solid #edf1f5; }
+        .pr-checklist li::before { content: "✓"; position: absolute; left: 0; top: 8px; width: 21px; height: 21px; border-radius: 50%; display: grid; place-items: center; background: #ddf5ee; color: #138b78; font-weight: 800; font-size: 13px; }
+        .pr-warning { padding: 18px 20px; background: #fff7e8; border: 1px solid #f2dfb8; border-radius: 11px; margin: 20px 0; }
+        .pr-warning strong { color: #805b1f; }
+        .pr-warning p { color: #705d3a; margin: 5px 0 0; font-size: 14px; }
+
+        /* Conclusión, FAQ, fuentes */
+        .pr-conclusion { margin-top: 30px; padding: 25px; background: linear-gradient(110deg, #142c45, #146b72); border-radius: 13px; color: white; }
+        .pr-conclusion h2 { color: white; margin: 0 0 10px; }
+        .pr-conclusion p { color: #e0edf0; margin: 0; }
+        .pr-faq details { border: 1px solid #e1e8f0; border-radius: 9px; margin: 10px 0; background: #fbfcfe; }
+        .pr-faq summary { padding: 14px 16px; color: #244760; font-weight: 700; cursor: pointer; }
+        .pr-faq details p { padding: 0 16px 14px; margin: 0; font-size: 14px; }
+        .pr-sources { border-top: 1px solid #e4eaf1; margin-top: 30px; padding-top: 20px; font-size: 13px; }
+        .pr-sources li { margin: 7px 0; color: #65778b; }
+
+        /* Barra lateral */
+        .pr-sidebar { display: grid; gap: 17px; position: sticky; top: 18px; }
+        .pr-side-card { background: #fff; border: 1px solid #e2eaf1; border-radius: 13px; padding: 20px; box-shadow: 0 5px 18px rgba(25,49,75,.035); }
+        .pr-side-card h3 { color: #1d405b; font-size: 17px; margin: 0 0 12px; }
+        .pr-side-card p { color: #6a7b8e; font-size: 13px; margin: 0; }
+        .pr-side-card ul { margin: 0; padding-left: 18px; }
+        .pr-side-card li { color: #5f7184; padding: 5px 0; font-size: 13px; }
+        .pr-side-card a { color: #087e79; font-weight: 700; text-decoration: none; }
+        .pr-side-card a:hover { text-decoration: underline; }
+        .pr-side-cta { background: linear-gradient(145deg, #142d48, #126c73); color: white; }
+        .pr-side-cta h3, .pr-side-cta p { color: white; }
+        .pr-side-cta a { display: inline-block; margin-top: 14px; padding: 9px 14px; border-radius: 7px; color: #123449; background: #6be0c9; }
+        .pr-related-link { display: block; padding: 9px 0; border-top: 1px solid #edf1f5; font-size: 13px; }
+
+        /* Pie de página */
+        .pr-footer { background: #101827; color: #bdcadd; padding: 35px 0; text-align: center; }
+        .pr-footer h3 { color: white; margin: 0 0 8px; }
+        .pr-footer p { margin: 5px 0; }
+        .pr-footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 18px; margin: 18px 0; }
+        .pr-footer a { color: #a9cbdc; text-decoration: none; font-size: 13px; }
+        .pr-footer a:hover { color: white; }
+        .pr-footer small { color: #91a0b4; }
+
+        @media (max-width: 900px) {
+            .pr-layout { grid-template-columns: 1fr; }
+            .pr-sidebar { position: static; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        }
+        @media (max-width: 650px) {
+            .pr-header-inner { flex-direction: column; }
+            .pr-nav ul { justify-content: center; gap: 11px; }
+            .pr-nav a { font-size: 12px; }
+            .pr-hero { min-height: 430px; }
+            .pr-hero::after { background: linear-gradient(90deg, rgba(9,21,37,.96), rgba(9,21,37,.72)); }
+            .pr-hero-content { padding: 48px 0; }
+            .pr-layout { padding-top: 22px; }
+            .pr-benefits { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .pr-use-grid, .pr-tools, .pr-case { grid-template-columns: 1fr; }
+            .pr-workflow { grid-template-columns: 1fr; }
+            .pr-flow-step { display: grid; grid-template-columns: 34px 1fr; gap: 4px 9px; text-align: left; align-items: center; }
+            .pr-flow-step b { grid-row: span 2; margin: 0; }
+            .pr-flow-step span { margin-top: 0; }
+            .pr-sidebar { grid-template-columns: 1fr; }
+            .pr-prompt-head { align-items: flex-start; flex-direction: column; }
+        }
+    </style>
 </head>
 
-<body>
+<body class="pr-page">
 
-<header>
-
-    <div class="logo">
-        <img src="img/logo.png" alt="IA Emprende" width="150">
+<header class="pr-header">
+    <div class="pr-header-inner">
+        <a class="pr-logo" href="index.html">
+            <img src="img/logo.png" alt="Logotipo de IA Emprende" width="145">
+        </a>
+        <nav class="pr-nav" aria-label="Navegación principal">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="podcast.html">Podcast</a></li>
+                <li><a href="blog.html" aria-current="page">Blog</a></li>
+                <li><a href="herramientas.html">Herramientas IA</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="sobre.html">Sobre nosotros</a></li>
+            </ul>
+        </nav>
     </div>
-
-    <nav>
-        <ul>
-            <li><a href="index.html">Inicio</a></li>
-            <li><a href="blog.html">Blog</a></li>
-            <li><a href="podcast.html">Podcast</a></li>
-            <li><a href="herramientas.html">Herramientas IA</a></li>
-            <li><a href="contacto.html">Contacto</a></li>
-            <li><a href="sobre.html">Sobre Nosotros</a></li>
-        </ul>
-    </nav>
-
 </header>
 
-<section class="hero">
+<main>
+    <section class="pr-hero" aria-labelledby="pr-title">
+        <img class="pr-hero-image" src="img/productividad-portada.webp"
+             alt="Espacio de trabajo moderno con portátil, herramientas digitales y panel de productividad"
+             width="1600" height="900" fetchpriority="high">
+        <div class="pr-hero-content">
+            <div class="pr-breadcrumb"><a href="index.html">Inicio</a> › <a href="blog.html">Blog</a> › Productividad</div>
+            <span class="pr-kicker">Productividad y automatización</span>
+            <h1 id="pr-title">Cómo utilizar la IA para aumentar la productividad de tu negocio</h1>
+            <p>Una guía práctica para identificar tareas, elegir herramientas y crear procesos más ágiles sin perder el control humano.</p>
+            <div class="pr-meta">
+                <span>📅 Actualizado: 29 de noviembre de 2026</span>
+                <span>◷ Tiempo de lectura: 10 minutos</span>
+                <span>✦ Nivel: Principiante e intermedio</span>
+            </div>
+        </div>
+    </section>
 
-    <h1>Cómo utilizar la Inteligencia Artificial para aumentar la productividad de tu negocio en 2026</h1>
+    <div class="pr-container pr-layout">
+        <article class="pr-article">
+            <p class="pr-intro">La inteligencia artificial puede ayudar a un negocio a redactar, resumir información, organizar consultas, analizar datos y conectar tareas entre aplicaciones. El resultado no depende de instalar muchas herramientas, sino de elegir un proceso concreto, definir qué debe mejorar y revisar la calidad de lo que produce la IA.</p>
 
-    <p>
-        Descubre cómo la IA está transformando empresas y emprendimientos en todo el mundo.
-    </p>
+            <div class="pr-summary">
+                <p><strong>La idea principal:</strong> empieza por una tarea repetitiva y de bajo riesgo. Prueba una herramienta con información no sensible, compara el resultado con el método actual y amplía el uso solo cuando el proceso sea confiable.</p>
+            </div>
 
-</section>
+            <nav class="pr-toc" aria-label="Índice del artículo">
+                <h2>📑 Contenido del artículo</h2>
+                <ol>
+                    <li><a href="#que-es">Qué significa aplicar IA a la productividad</a></li>
+                    <li><a href="#beneficios">Beneficios y límites</a></li>
+                    <li><a href="#areas">Áreas del negocio donde puede ayudar</a></li>
+                    <li><a href="#herramientas">Herramientas para distintos trabajos</a></li>
+                    <li><a href="#flujo">Cómo diseñar un flujo de trabajo con IA</a></li>
+                    <li><a href="#caso">Ejemplo práctico en una empresa de servicios</a></li>
+                    <li><a href="#prompt">Prompt para analizar una tarea</a></li>
+                    <li><a href="#implementar">Plan de implementación en cinco pasos</a></li>
+                    <li><a href="#medir">Cómo medir si realmente mejora</a></li>
+                    <li><a href="#seguridad">Privacidad y supervisión humana</a></li>
+                    <li><a href="#faq">Preguntas frecuentes</a></li>
+                </ol>
+            </nav>
 
-<section class="blog">
+            <section id="que-es">
+                <h2>¿Qué es la IA aplicada a la productividad?</h2>
+                <p>Es el uso de sistemas capaces de procesar lenguaje, generar contenido, analizar información o ejecutar pasos definidos para apoyar el trabajo diario. En una empresa puede servir para preparar borradores, resumir reuniones, clasificar solicitudes, ordenar documentos o producir un primer análisis de una hoja de cálculo.</p>
+                <p>La IA no convierte automáticamente un proceso desordenado en uno eficiente. Primero hay que entender qué tarea se realiza, quién la valida, qué información necesita y qué resultado debe entregar.</p>
+            </section>
 
-    <div class="card">
+            <section id="beneficios">
+                <h2>Beneficios que puede aportar a un negocio</h2>
+                <p>Cuando se aplica a una tarea adecuada y se revisan sus resultados, la IA puede ayudar a reducir trabajo mecánico y dejar más tiempo para las decisiones y la relación con los clientes.</p>
+                <div class="pr-benefits">
+                    <div class="pr-benefit"><span class="pr-icon">⏱️</span><strong>Menos tareas repetitivas</strong><small>Primeros borradores, resúmenes y clasificación.</small></div>
+                    <div class="pr-benefit"><span class="pr-icon">🗂️</span><strong>Información organizada</strong><small>Extraer puntos clave y ordenar documentos.</small></div>
+                    <div class="pr-benefit"><span class="pr-icon">💬</span><strong>Mejor preparación de respuestas</strong><small>Crear borradores para que una persona los revise.</small></div>
+                    <div class="pr-benefit"><span class="pr-icon">📊</span><strong>Análisis más accesible</strong><small>Explorar tendencias y resumir datos disponibles.</small></div>
+                </div>
+                <p>Estos beneficios no son automáticos ni garantizan una reducción de costos. Dependen de la calidad de los datos, la configuración, la frecuencia de la tarea y el tiempo que requiere verificar el resultado.</p>
+            </section>
 
-        <h2>Introducción</h2>
+            <section id="areas">
+                <h2>Áreas del negocio donde puedes aplicar IA</h2>
+                <div class="pr-use-grid">
+                    <div class="pr-use-card"><span class="pr-use-icon">📣</span><h3>Marketing y contenidos</h3><p>Preparar calendarios editoriales, adaptar textos a distintos canales, proponer titulares y crear borradores de campañas. La marca debe revisar tono, datos y promesas antes de publicar.</p></div>
+                    <div class="pr-use-card"><span class="pr-use-icon">🤝</span><h3>Ventas y seguimiento</h3><p>Resumir conversaciones, preparar propuestas, ordenar preguntas frecuentes y redactar mensajes de seguimiento. La información comercial debe comprobarse antes de enviarla.</p></div>
+                    <div class="pr-use-card"><span class="pr-use-icon">🎧</span><h3>Atención al cliente</h3><p>Clasificar solicitudes, localizar respuestas en una base de conocimiento y preparar borradores. Los reclamos, excepciones y decisiones sensibles necesitan revisión de una persona.</p></div>
+                    <div class="pr-use-card"><span class="pr-use-icon">🧾</span><h3>Administración</h3><p>Resumir documentos, extraer campos de formularios, preparar informes y convertir notas en listas de tareas. Los registros contables y datos críticos deben validarse.</p></div>
+                    <div class="pr-use-card"><span class="pr-use-icon">📈</span><h3>Análisis de información</h3><p>Explorar hojas de cálculo, explicar variaciones y sugerir preguntas para investigar. Verifica fórmulas, filtros, periodos y fuentes antes de decidir.</p></div>
+                    <div class="pr-use-card"><span class="pr-use-icon">⚙️</span><h3>Operaciones y coordinación</h3><p>Resumir reuniones, generar listas de pendientes, documentar procedimientos y conectar aplicaciones mediante plataformas de automatización.</p></div>
+                </div>
+            </section>
 
-        <p>
-            La Inteligencia Artificial (IA) se ha convertido en una herramienta fundamental para empresas de todos los tamaños. Desde pequeñas startups hasta grandes corporaciones, la IA está ayudando a automatizar procesos, reducir costos y mejorar la productividad.
-        </p>
+            <section id="herramientas">
+                <h2>Herramientas de IA que pueden apoyar la productividad</h2>
+                <p>No existe una única plataforma adecuada para todos los negocios. Estas opciones resuelven tareas distintas; antes de elegir, revisa qué funciones incluye tu plan, si están disponibles en tu región y qué datos procesa el servicio.</p>
 
-        <p>
-            En 2026, la adopción de herramientas inteligentes ya no es una ventaja opcional, sino una necesidad para competir en un mercado cada vez más digitalizado. Los emprendedores que incorporan estas tecnologías pueden ahorrar cientos de horas de trabajo al año y concentrarse en actividades estratégicas que generan crecimiento.
-        </p>
+                <div class="pr-tools">
+                    <div class="pr-tool">
+                        <div class="pr-tool-head"><span class="pr-tool-icon">✍️</span><h3>ChatGPT</h3></div>
+                        <p>Útil para redactar, reescribir, resumir, generar ideas, analizar archivos y explorar datos. Las herramientas disponibles dependen del plan y de la configuración de la cuenta.</p>
+                        <small>Uso recomendado: borradores, análisis inicial y documentación.</small>
+                        <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">Visitar ChatGPT ↗</a>
+                    </div>
+                    <div class="pr-tool">
+                        <div class="pr-tool-head"><span class="pr-tool-icon">🔎</span><h3>Gemini</h3></div>
+                        <p>Asistente de Google para investigar, trabajar con distintos tipos de información y, según la edición de Workspace, apoyar tareas dentro de aplicaciones como Docs, Gmail, Sheets y Slides.</p>
+                        <small>Uso recomendado: investigación y trabajo dentro del entorno Google.</small>
+                        <a href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer">Visitar Gemini ↗</a>
+                    </div>
+                    <div class="pr-tool">
+                        <div class="pr-tool-head"><span class="pr-tool-icon">📄</span><h3>Claude</h3></div>
+                        <p>Puede ayudar a analizar documentos y trabajar con archivos, incluidos documentos, hojas de cálculo y presentaciones, según las funciones habilitadas en la cuenta.</p>
+                        <small>Uso recomendado: revisión de documentos y preparación de entregables.</small>
+                        <a href="https://claude.ai/" target="_blank" rel="noopener noreferrer">Visitar Claude ↗</a>
+                    </div>
+                    <div class="pr-tool">
+                        <div class="pr-tool-head"><span class="pr-tool-icon">🪟</span><h3>Microsoft Copilot</h3></div>
+                        <p>Apoya tareas de conversación, redacción y resumen. La integración con Word, Excel, Outlook y otros datos de Microsoft 365 depende de la licencia y del entorno.</p>
+                        <small>Uso recomendado: trabajo con documentos, correo y hojas de cálculo.</small>
+                        <a href="https://copilot.microsoft.com/" target="_blank" rel="noopener noreferrer">Visitar Copilot ↗</a>
+                    </div>
+                    <div class="pr-tool">
+                        <div class="pr-tool-head"><span class="pr-tool-icon">🗒️</span><h3>Notion AI</h3></div>
+                        <p>Ayuda a redactar y resumir páginas, organizar notas, consultar información del espacio de trabajo y apoyar tareas con bases de datos y reuniones.</p>
+                        <small>Uso recomendado: documentación, notas y seguimiento de proyectos.</small>
+                        <a href="https://www.notion.com/product/ai" target="_blank" rel="noopener noreferrer">Visitar Notion AI ↗</a>
+                    </div>
+                    <div class="pr-tool">
+                        <div class="pr-tool-head"><span class="pr-tool-icon">🔗</span><h3>Make</h3></div>
+                        <p>Permite diseñar flujos visuales que conectan aplicaciones y ejecutan pasos según reglas. Puede incorporar IA para clasificar, resumir o transformar información.</p>
+                        <small>Uso recomendado: automatizar procesos entre varias aplicaciones.</small>
+                        <a href="https://www.make.com/" target="_blank" rel="noopener noreferrer">Visitar Make ↗</a>
+                    </div>
+                    <div class="pr-tool">
+                        <div class="pr-tool-head"><span class="pr-tool-icon">⚡</span><h3>Zapier</h3></div>
+                        <p>Conecta aplicaciones mediante flujos que reaccionan a eventos y realizan acciones. Sus funciones de IA ayudan a crear o revisar automatizaciones.</p>
+                        <small>Uso recomendado: conectar formularios, correo, hojas y otras aplicaciones.</small>
+                        <a href="https://zapier.com/" target="_blank" rel="noopener noreferrer">Visitar Zapier ↗</a>
+                    </div>
+                </div>
 
-        <h2>¿Qué es la Inteligencia Artificial aplicada a los negocios?</h2>
+                <div class="pr-plan-note"><strong>Antes de contratar:</strong> comprueba los límites, precios, funciones y condiciones de uso en la web oficial. Una función disponible en una demostración o plan específico no necesariamente está incluida en todas las cuentas.</div>
+            </section>
 
-        <p>
-            La Inteligencia Artificial es la capacidad de un sistema informático para realizar tareas que normalmente requieren inteligencia humana, como analizar información, generar contenido, reconocer patrones y tomar decisiones basadas en datos.
-        </p>
+            <section id="flujo">
+                <h2>Cómo diseñar un flujo de trabajo con IA</h2>
+                <p>Una automatización útil comienza con un proceso definido. El siguiente esquema muestra una forma ordenada de introducir IA sin entregar todo el control al sistema.</p>
+                <div class="pr-workflow" aria-label="Proceso de implementación de inteligencia artificial en cinco pasos">
+                    <div class="pr-flow-step"><b>1</b><strong>Identificar</strong><span>Elegir una tarea repetitiva.</span></div>
+                    <div class="pr-flow-step"><b>2</b><strong>Preparar</strong><span>Definir datos, reglas y resultado.</span></div>
+                    <div class="pr-flow-step"><b>3</b><strong>Asistir</strong><span>La IA genera una propuesta.</span></div>
+                    <div class="pr-flow-step"><b>4</b><strong>Revisar</strong><span>Una persona valida el resultado.</span></div>
+                    <div class="pr-flow-step"><b>5</b><strong>Medir</strong><span>Comparar calidad y tiempo.</span></div>
+                </div>
+                <p>Empieza con una tarea acotada, como resumir solicitudes o preparar borradores. No conectes desde el primer día un sistema de IA con pagos, cambios contractuales o envíos automáticos a clientes sin pruebas, permisos y controles.</p>
+            </section>
 
-        <p>
-            En el ámbito empresarial, estas capacidades permiten automatizar tareas repetitivas y optimizar procesos que antes requerían grandes cantidades de tiempo y recursos.
-        </p>
+            <section id="caso">
+                <h2>Ejemplo práctico: una pequeña empresa de servicios</h2>
+                <p>Imagina una empresa que recibe consultas por correo y WhatsApp sobre precios, horarios, cambios de servicio y solicitudes de soporte. El equipo puede usar IA para ordenar la bandeja de entrada y preparar respuestas, manteniendo la decisión final en manos de una persona.</p>
+                <div class="pr-case">
+                    <img src="img/productividad-ejemplo.webp" alt="Profesional revisando un panel de datos y tareas en una computadora dentro de una oficina" width="1600" height="900" loading="lazy" decoding="async">
+                    <div class="pr-case-copy">
+                        <h3>Flujo sugerido</h3>
+                        <ol class="pr-case-list">
+                            <li>Se recibe una consulta y se registra en una lista de seguimiento.</li>
+                            <li>La IA propone una categoría: precio, agenda, cambio o soporte.</li>
+                            <li>Prepara un borrador usando respuestas previamente aprobadas.</li>
+                            <li>Un colaborador comprueba los datos y autoriza el envío.</li>
+                            <li>Se actualiza el estado para no perder el seguimiento.</li>
+                        </ol>
+                    </div>
+                </div>
+                <div class="pr-callout"><p><strong>Qué mejora se busca:</strong> reducir la clasificación manual y facilitar la preparación de respuestas consistentes. El equipo debe comparar el tiempo y la tasa de correcciones antes y después del piloto; no se debe asumir un ahorro sin medirlo.</p></div>
+            </section>
 
-        <h2>Principales beneficios de la IA para las empresas</h2>
+            <section id="prompt">
+                <h2>Prompt para analizar una tarea de tu negocio</h2>
+                <p>Puedes adaptar esta instrucción en ChatGPT, Gemini o Claude. Describe el proceso con información ficticia o anonimizada; no incluyas datos personales ni información confidencial.</p>
+                <div class="pr-prompt">
+                    <div class="pr-prompt-head">
+                        <strong>🧩 Prompt listo para copiar</strong>
+                        <button class="pr-copy-btn" type="button" id="prCopyPrompt">Copiar prompt</button>
+                    </div>
+                    <pre id="prPromptText">Actúa como asesor de mejora de procesos para una pequeña empresa.
 
-        <h3>1. Ahorro de tiempo</h3>
+Analiza esta tarea: [describe la tarea].
 
-        <p>
-            Muchas tareas administrativas pueden realizarse en minutos mediante herramientas de IA. La redacción de correos electrónicos, informes, propuestas comerciales y publicaciones para redes sociales son algunos ejemplos.
-        </p>
+1. Resume el proceso actual en pasos sencillos.
+2. Identifica qué partes son repetitivas y cuáles requieren criterio humano.
+3. Propón cómo podría ayudar una herramienta de IA, sin asumir que debe automatizarse todo.
+4. Indica qué información necesitaría el sistema y qué datos no deberían compartirse.
+5. Diseña un flujo de trabajo con un punto de revisión humana.
+6. Sugiere cómo medir el resultado: tiempo empleado, errores, correcciones y satisfacción del cliente.
+7. Señala riesgos, límites y condiciones para detener la automatización.
 
-        <h3>2. Reducción de costos</h3>
+No inventes cifras ni resultados. Si falta información, pregunta antes de concluir.</pre>
+                    <span class="pr-copy-status" id="prCopyStatus" aria-live="polite"></span>
+                </div>
+            </section>
 
-        <p>
-            Al automatizar procesos repetitivos, las empresas pueden disminuir gastos operativos y aumentar la eficiencia de sus equipos de trabajo.
-        </p>
+            <section id="implementar">
+                <h2>Plan para implementar IA en cinco pasos</h2>
+                <div class="pr-workflow">
+                    <div class="pr-flow-step"><b>1</b><strong>Elige una tarea</strong><span>Que sea frecuente, clara y de bajo riesgo.</span></div>
+                    <div class="pr-flow-step"><b>2</b><strong>Registra el punto de partida</strong><span>Anota tiempo, pasos y errores habituales.</span></div>
+                    <div class="pr-flow-step"><b>3</b><strong>Prueba una herramienta</strong><span>Usa datos ficticios o anonimizados.</span></div>
+                    <div class="pr-flow-step"><b>4</b><strong>Revisa con el equipo</strong><span>Corrige instrucciones y controles.</span></div>
+                    <div class="pr-flow-step"><b>5</b><strong>Decide con evidencia</strong><span>Amplía, ajusta o descarta el piloto.</span></div>
+                </div>
+                <p>Evita implementar varias herramientas a la vez. Un piloto pequeño permite saber qué parte del proceso aporta valor y qué problemas deben corregirse antes de extenderlo a otras áreas.</p>
+            </section>
 
-        <h3>3. Mejor atención al cliente</h3>
+            <section id="medir">
+                <h2>Cómo medir si la IA realmente mejora la productividad</h2>
+                <p>Compara el proceso anterior con el piloto usando el mismo tipo de tarea y un periodo razonable. Además del tiempo, observa la calidad del resultado y el esfuerzo de revisión.</p>
+                <div class="pr-table-wrap">
+                    <table class="pr-table">
+                        <thead><tr><th>Indicador</th><th>Qué observar</th><th>Pregunta de control</th></tr></thead>
+                        <tbody>
+                            <tr><td>Tiempo de ejecución</td><td>Cuánto tarda la tarea completa, incluida la revisión.</td><td>¿El proceso total es más ágil?</td></tr>
+                            <tr><td>Correcciones</td><td>Cuántas veces hay que modificar la respuesta generada.</td><td>¿La calidad es aceptable?</td></tr>
+                            <tr><td>Errores</td><td>Datos incorrectos, omisiones o respuestas fuera de contexto.</td><td>¿El riesgo está controlado?</td></tr>
+                            <tr><td>Consistencia</td><td>Si se siguen los criterios y formatos acordados.</td><td>¿El resultado es uniforme?</td></tr>
+                            <tr><td>Experiencia del cliente</td><td>Reclamos, claridad y percepción del servicio.</td><td>¿La atención mejora o empeora?</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p>Registra también el costo de la herramienta, el tiempo de capacitación y el mantenimiento del flujo. Una automatización no es conveniente si el costo o los errores superan el beneficio.</p>
+            </section>
 
-        <p>
-            Los asistentes virtuales permiten responder consultas las 24 horas del día, mejorando la experiencia del usuario y reduciendo tiempos de espera.
-        </p>
+            <section id="seguridad">
+                <h2>Privacidad, seguridad y supervisión humana</h2>
+                <p>Antes de copiar información empresarial en una herramienta de IA, consulta las políticas de tu organización y las condiciones del proveedor. Revisa qué datos se procesan, cuánto tiempo se conservan, quién puede acceder y qué controles ofrece el plan contratado.</p>
+                <div class="pr-warning">
+                    <strong>Regla práctica:</strong>
+                    <p>No introduzcas contraseñas, datos bancarios, identificaciones, expedientes de clientes ni documentos confidenciales en cuentas o herramientas que no hayan sido aprobadas para ese uso. Anonimiza la información cuando sea posible y pide autorización antes de conectar aplicaciones.</p>
+                </div>
+                <ul class="pr-checklist">
+                    <li>Verifica nombres, fechas, importes, citas y datos antes de utilizarlos.</li>
+                    <li>Define qué tareas puede apoyar la IA y cuáles requieren aprobación humana.</li>
+                    <li>Limita los permisos de las aplicaciones conectadas al mínimo necesario.</li>
+                    <li>Conserva un registro de cambios cuando el proceso afecte a clientes o documentos importantes.</li>
+                    <li>Ofrece una alternativa humana cuando una respuesta automatizada no resuelva la consulta.</li>
+                </ul>
+            </section>
 
-        <h3>4. Toma de decisiones basada en datos</h3>
+            <section class="pr-conclusion">
+                <h2>Conclusión</h2>
+                <p>La inteligencia artificial puede ayudar a un negocio a trabajar con más orden y aprovechar mejor su tiempo, siempre que se utilice para resolver tareas bien definidas. La mejor forma de empezar es elegir un proceso pequeño, probar una herramienta, revisar cada resultado y medir si la mejora es real. La tecnología acompaña al equipo; no sustituye su criterio ni la responsabilidad sobre las decisiones.</p>
+            </section>
 
-        <p>
-            Las herramientas inteligentes pueden analizar grandes volúmenes de información y detectar tendencias que ayuden a tomar decisiones más acertadas.
-        </p>
+            <section id="faq" class="pr-faq">
+                <h2>Preguntas frecuentes</h2>
+                <details>
+                    <summary>¿Una pequeña empresa necesita varias herramientas de IA?</summary>
+                    <p>No. Conviene empezar con una herramienta que resuelva una necesidad concreta. Añade otras solo cuando exista un proceso claro que justifique la integración.</p>
+                </details>
+                <details>
+                    <summary>¿La IA puede trabajar sin supervisión?</summary>
+                    <p>Algunas tareas rutinarias pueden automatizarse con reglas y controles, pero las respuestas a clientes, los cambios de datos y las decisiones importantes deben tener revisión y mecanismos para corregir errores.</p>
+                </details>
+                <details>
+                    <summary>¿Qué proceso debería automatizar primero?</summary>
+                    <p>Busca una tarea frecuente, repetitiva, fácil de describir y de bajo riesgo, como clasificar consultas o resumir notas. Evita empezar por procesos que involucren pagos, contratos o información sensible.</p>
+                </details>
+                <details>
+                    <summary>¿Las herramientas mencionadas son gratuitas?</summary>
+                    <p>No todas sus funciones están disponibles sin costo. Los planes, límites e integraciones cambian; revisa las condiciones vigentes en la web oficial de cada proveedor antes de adoptarla.</p>
+                </details>
+            </section>
 
-        <h2>Herramientas de IA más utilizadas en 2026</h2>
+            <section class="pr-sources" aria-label="Fuentes oficiales y documentación">
+                <h2>Fuentes y documentación oficial</h2>
+                <p>Consulta las páginas de los proveedores para verificar las funciones, condiciones y disponibilidad antes de implementar una herramienta.</p>
+                <ul>
+                    <li><a href="https://help.openai.com/en/articles/9260256-chatgpt-capabilities-overview" target="_blank" rel="noopener noreferrer">OpenAI: descripción de las capacidades de ChatGPT</a>.</li>
+                    <li><a href="https://knowledge.workspace.google.com/admin/generative-ai/workspace-with-gemini/google-workspace-with-gemini" target="_blank" rel="noopener noreferrer">Google Workspace: funciones de Gemini en Workspace</a>.</li>
+                    <li><a href="https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude" target="_blank" rel="noopener noreferrer">Anthropic: creación y edición de archivos con Claude</a>.</li>
+                    <li><a href="https://support.microsoft.com/en-us/microsoft-365-copilot/how-copilot-chat-works-in-microsoft-365-apps" target="_blank" rel="noopener noreferrer">Microsoft: funcionamiento de Copilot Chat en aplicaciones de Microsoft 365</a>.</li>
+                    <li><a href="https://www.notion.com/help/notion-ai-faqs" target="_blank" rel="noopener noreferrer">Notion: preguntas frecuentes sobre Notion AI</a>.</li>
+                    <li><a href="https://www.make.com/ai-automation" target="_blank" rel="noopener noreferrer">Make: automatización de flujos con IA</a>.</li>
+                    <li><a href="https://help.zapier.com/hc/en-us/articles/26583719914381-Use-of-AI-within-Zapier" target="_blank" rel="noopener noreferrer">Zapier: uso de funciones de IA en automatizaciones</a>.</li>
+                </ul>
+            </section>
 
-        <h3>ChatGPT</h3>
+            <section>
+                <h2>También te puede interesar</h2>
+                <ul class="pr-checklist">
+                    <li><a href="articulo-chatgpt.html">Cómo ganar dinero con ChatGPT</a></li>
+                    <li><a href="articulo-herramientas-gratuitas.html">Las 10 mejores herramientas IA gratuitas</a></li>
+                    <li><a href="articulo-ganar-dinero-ia.html">Cómo ganar dinero con inteligencia artificial</a></li>
+                </ul>
+            </section>
+        </article>
 
-        <p>
-            Ideal para generación de contenido, redacción de artículos, correos electrónicos, planes de negocio y automatización de tareas administrativas.
-        </p>
+        <aside class="pr-sidebar">
+            <div class="pr-side-card">
+                <h3>📑 En este artículo</h3>
+                <ul>
+                    <li><a href="#beneficios">Beneficios de la IA</a></li>
+                    <li><a href="#areas">Áreas de aplicación</a></li>
+                    <li><a href="#herramientas">Herramientas</a></li>
+                    <li><a href="#caso">Ejemplo práctico</a></li>
+                    <li><a href="#implementar">Plan de implementación</a></li>
+                    <li><a href="#seguridad">Privacidad y seguridad</a></li>
+                </ul>
+            </div>
 
-        <h3>Gemini</h3>
+            <div class="pr-side-card pr-side-cta">
+                <h3>🤖 Explora más herramientas</h3>
+                <p>Encuentra plataformas de IA para crear contenido, investigar y organizar el trabajo de tu negocio.</p>
+                <a href="herramientas.html">Ver herramientas IA →</a>
+            </div>
 
-        <p>
-            La solución de Google permite realizar investigaciones, generar contenido y acceder rápidamente a información relevante.
-        </p>
+            <div class="pr-side-card">
+                <h3>📚 Artículos relacionados</h3>
+                <a class="pr-related-link" href="articulo-chatgpt.html">Cómo ganar dinero con ChatGPT →</a>
+                <a class="pr-related-link" href="articulo-herramientas-gratuitas.html">10 herramientas IA gratuitas →</a>
+                <a class="pr-related-link" href="articulo-ganar-dinero-ia.html">Cómo ganar dinero con IA →</a>
+            </div>
 
-        <h3>Claude</h3>
-
-        <p>
-            Especialmente útil para el análisis de documentos extensos y procesamiento avanzado de información empresarial.
-        </p>
-
-        <h3>Midjourney</h3>
-
-        <p>
-            Herramienta enfocada en la generación de imágenes mediante inteligencia artificial para marketing y diseño visual.
-        </p>
-
-        <h2>Aplicaciones prácticas en los negocios</h2>
-
-        <h3>Marketing Digital</h3>
-
-        <ul>
-            <li>Creación de contenido para redes sociales.</li>
-            <li>Generación de campañas publicitarias.</li>
-            <li>Optimización SEO.</li>
-            <li>Análisis de rendimiento.</li>
-        </ul>
-
-        <h3>Ventas</h3>
-
-        <ul>
-            <li>Identificación de clientes potenciales.</li>
-            <li>Automatización de seguimiento comercial.</li>
-            <li>Personalización de ofertas.</li>
-        </ul>
-
-        <h3>Atención al Cliente</h3>
-
-        <ul>
-            <li>Chatbots inteligentes.</li>
-            <li>Respuestas automáticas.</li>
-            <li>Soporte continuo 24/7.</li>
-        </ul>
-
-        <h3>Administración</h3>
-
-        <ul>
-            <li>Generación automática de informes.</li>
-            <li>Organización de documentos.</li>
-            <li>Automatización de procesos internos.</li>
-        </ul>
-
-        <h2>Cómo implementar IA en tu empresa</h2>
-
-        <p>
-            El primer paso consiste en identificar tareas repetitivas que consumen tiempo y recursos. Posteriormente se deben seleccionar herramientas adecuadas para automatizar dichas actividades.
-        </p>
-
-        <p>
-            Es recomendable comenzar con proyectos pequeños y medir resultados antes de expandir la implementación a otras áreas de la organización.
-        </p>
-
-        <p>
-            También es fundamental capacitar al personal para garantizar un uso eficiente de las nuevas tecnologías.
-        </p>
-
-        <h2>Retos y consideraciones</h2>
-
-        <p>
-            Aunque la IA ofrece grandes ventajas, es importante mantener supervisión humana sobre los procesos automatizados.
-        </p>
-
-        <p>
-            La calidad de los resultados depende de la calidad de los datos y de las instrucciones proporcionadas a las herramientas utilizadas.
-        </p>
-
-        <p>
-            Además, las empresas deben prestar atención a la privacidad de la información y al cumplimiento de normativas relacionadas con protección de datos.
-        </p>
-
-        <h2>El futuro de la Inteligencia Artificial</h2>
-
-        <p>
-            Los próximos años traerán avances significativos en automatización, asistentes virtuales, análisis predictivo y sistemas capaces de colaborar de manera más eficiente con las personas.
-        </p>
-
-        <p>
-            Las organizaciones que adopten estas tecnologías desde ahora estarán mejor preparadas para enfrentar los desafíos del mercado y aprovechar nuevas oportunidades de crecimiento.
-        </p>
-
-        <h2>Conclusión</h2>
-
-        <p>
-            La Inteligencia Artificial está transformando la manera de trabajar y hacer negocios. Su implementación permite aumentar la productividad, reducir costos y mejorar la experiencia de clientes y colaboradores.
-        </p>
-
-        <p>
-            Para emprendedores y empresas, aprender a utilizar estas herramientas representa una oportunidad estratégica para crecer y mantenerse competitivos en la economía digital.
-        </p>
-
+            <div class="pr-side-card">
+                <h3>💡 Consejo para empezar</h3>
+                <p>Elige una tarea repetitiva, define cómo se ve un buen resultado y prueba la IA con datos no sensibles antes de automatizar el proceso.</p>
+            </div>
+        </aside>
     </div>
+</main>
 
-</section>
-
-<footer>
-    <p>© 2026 IA Emprende | Todos los derechos reservados</p>
+<footer class="pr-footer">
+    <div class="pr-container">
+        <h3>IA Emprende</h3>
+        <p>Inteligencia Artificial + Negocios + Productividad</p>
+        <div class="pr-footer-links">
+            <a href="index.html">Inicio</a>
+            <a href="blog.html">Blog</a>
+            <a href="podcast.html">Podcast</a>
+            <a href="herramientas.html">Herramientas IA</a>
+            <a href="sobre.html">Sobre nosotros</a>
+            <a href="contacto.html">Contacto</a>
+        </div>
+        <small>© 2026 IA Emprende. Todos los derechos reservados.</small>
+    </div>
 </footer>
+
+<script>
+    (function () {
+        const button = document.getElementById("prCopyPrompt");
+        const prompt = document.getElementById("prPromptText");
+        const status = document.getElementById("prCopyStatus");
+
+        if (!button || !prompt || !status) return;
+
+        button.addEventListener("click", async function () {
+            const text = prompt.innerText;
+            try {
+                await navigator.clipboard.writeText(text);
+                status.textContent = "Prompt copiado. Ya puedes pegarlo en tu herramienta de IA.";
+            } catch (error) {
+                status.textContent = "No se pudo copiar automáticamente. Selecciona el texto del prompt y cópialo manualmente.";
+            }
+        });
+    })();
+</script>
 
 </body>
 </html>
