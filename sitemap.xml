@@ -2,14 +2,12 @@
 
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
+    <!-- Página principal -->
     <url>
         <loc>https://johnnyxavier1995-sketch.github.io/ia-emprende/</loc>
     </url>
 
-    <url>
-        <loc>https://johnnyxavier1995-sketch.github.io/ia-emprende/index.html</loc>
-    </url>
-
+    <!-- Secciones principales -->
     <url>
         <loc>https://johnnyxavier1995-sketch.github.io/ia-emprende/blog.html</loc>
     </url>
@@ -30,6 +28,7 @@
         <loc>https://johnnyxavier1995-sketch.github.io/ia-emprende/sobre.html</loc>
     </url>
 
+    <!-- Artículos publicados -->
     <url>
         <loc>https://johnnyxavier1995-sketch.github.io/ia-emprende/articulo-chatgpt.html</loc>
     </url>
