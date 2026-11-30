@@ -512,6 +512,26 @@
         });
     });
 
+    // Medir en GA4 cada visita desde el directorio hacia una herramienta externa.
+    // Usa el Google tag que ya está instalado en esta página.
+    cards.forEach(function (card) {
+        const toolLink = card.querySelector('.tool-link');
+        if (!toolLink) return;
+
+        toolLink.addEventListener('click', function () {
+            const nameElement = card.querySelector('h3');
+            const categoryElement = card.querySelector('.tool-category');
+
+            if (typeof window.gtag === 'function') {
+                window.gtag('event', 'tool_click', {
+                    tool_name: nameElement ? nameElement.textContent.trim() : 'Herramienta sin nombre',
+                    tool_category: categoryElement ? categoryElement.textContent.trim() : 'Sin categoría',
+                    destination_url: toolLink.href
+                });
+            }
+        });
+    });
+
     applyFilters();
 })();
 </script>
