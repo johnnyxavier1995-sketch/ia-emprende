@@ -1,71 +1,520 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-36V3R0C1T7"></script>
-<script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-36V3R0C1T7');
-</script>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Herramientas IA - IA Emprende</title>
-<link rel="stylesheet" href="css/style.css">
+    <!-- Google Analytics 4: se conserva el ID existente de IA Emprende -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-36V3R0C1T7"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-36V3R0C1T7');
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow">
+    <meta name="description" content="Explora un directorio de herramientas de inteligencia artificial para emprendedores: asistentes, investigación, diseño, video, productividad y automatización.">
+    <meta name="theme-color" content="#0f172a">
+    <link rel="canonical" href="https://johnnyxavier1995-sketch.github.io/ia-emprende/herramientas.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Directorio de herramientas de IA para emprendedores | IA Emprende">
+    <meta property="og:description" content="Encuentra herramientas de inteligencia artificial para crear contenido, investigar, diseñar y automatizar tu negocio.">
+    <meta property="og:url" content="https://johnnyxavier1995-sketch.github.io/ia-emprende/herramientas.html">
+
+    <title>Directorio de herramientas de IA para emprendedores | IA Emprende</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        :root {
+            --tools-navy: #0f172a;
+            --tools-navy-2: #172c49;
+            --tools-teal: #63d6c1;
+            --tools-teal-dark: #167f79;
+            --tools-bg: #f3f7fb;
+            --tools-ink: #182b46;
+            --tools-muted: #64748b;
+            --tools-border: #dce5ef;
+            --tools-white: #ffffff;
+            --tools-shadow: 0 14px 35px rgba(15, 23, 42, .08);
+        }
+
+        body.tools-page {
+            margin: 0;
+            background: var(--tools-bg);
+            color: var(--tools-ink);
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.55;
+        }
+
+        .tools-page *, .tools-page *::before, .tools-page *::after { box-sizing: border-box; }
+        .tools-page a { text-decoration: none; }
+
+        .tools-header {
+            position: relative;
+            z-index: 10;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 28px;
+            width: 100%;
+            min-height: 108px;
+            padding: 16px clamp(20px, 5vw, 76px);
+            background: var(--tools-navy);
+            color: #fff;
+        }
+
+        .tools-brand { display: inline-flex; align-items: center; flex: 0 0 auto; }
+        .tools-brand img { display: block; width: 172px; max-width: 100%; height: auto; object-fit: contain; }
+
+        .tools-nav { display: flex; align-items: center; justify-content: flex-end; gap: clamp(14px, 2vw, 30px); flex-wrap: wrap; }
+        .tools-nav a {
+            color: #f8fafc;
+            font-size: 15px;
+            font-weight: 700;
+            white-space: nowrap;
+            transition: color .2s ease;
+        }
+        .tools-nav a:hover, .tools-nav a[aria-current="page"] { color: var(--tools-teal); }
+
+        .tools-menu-toggle {
+            display: none;
+            border: 1px solid rgba(255,255,255,.28);
+            border-radius: 10px;
+            padding: 9px 12px;
+            background: transparent;
+            color: white;
+            font-size: 22px;
+            cursor: pointer;
+        }
+
+        .tools-hero {
+            position: relative;
+            overflow: hidden;
+            padding: clamp(66px, 9vw, 112px) 22px 92px;
+            background: radial-gradient(circle at 82% 15%, rgba(79, 160, 198, .32), transparent 34%), linear-gradient(120deg, #101b30 0%, #173451 58%, #155b67 100%);
+            color: #fff;
+            text-align: center;
+        }
+        .tools-hero::before, .tools-hero::after {
+            position: absolute;
+            content: "";
+            border: 1px solid rgba(99,214,193,.22);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+        .tools-hero::before { width: 390px; height: 390px; right: -105px; top: -175px; }
+        .tools-hero::after { width: 255px; height: 255px; left: -90px; bottom: -150px; }
+        .tools-hero-inner { position: relative; z-index: 1; max-width: 970px; margin: 0 auto; }
+        .tools-eyebrow { margin: 0 0 15px; color: var(--tools-teal); font-size: 13px; font-weight: 800; letter-spacing: .17em; text-transform: uppercase; }
+        .tools-hero h1 { max-width: 900px; margin: 0 auto 18px; color: #fff; font-size: clamp(36px, 5.3vw, 60px); line-height: 1.08; letter-spacing: -.035em; }
+        .tools-hero p { max-width: 730px; margin: 0 auto; color: #d7e4f2; font-size: clamp(17px, 2vw, 20px); }
+        .tools-hero-note { display: inline-flex; align-items: center; gap: 8px; margin-top: 25px; padding: 8px 13px; border: 1px solid rgba(255,255,255,.2); border-radius: 999px; background: rgba(255,255,255,.08); color: #e7f4f5; font-size: 13px; }
+
+        .tools-main { width: min(1160px, calc(100% - 36px)); margin: -38px auto 0; position: relative; z-index: 2; }
+        .tools-search-panel { padding: 20px; border: 1px solid var(--tools-border); border-radius: 20px; background: #fff; box-shadow: var(--tools-shadow); }
+        .tools-search-wrap { display: flex; align-items: center; gap: 12px; min-height: 58px; padding: 0 17px; border: 1px solid #d7e1eb; border-radius: 13px; background: #f8fafc; }
+        .tools-search-icon { color: var(--tools-teal-dark); font-size: 22px; }
+        .tools-search-wrap input { width: 100%; min-width: 0; border: 0; outline: 0; background: transparent; color: var(--tools-ink); font: inherit; font-size: 16px; }
+        .tools-search-wrap input::placeholder { color: #8291a4; }
+        .tools-search-meta { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 12px 3px 0; color: var(--tools-muted); font-size: 13px; }
+
+        .tools-categories { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin: 25px 0 37px; }
+        .tools-filter {
+            border: 1px solid #d4dfeb;
+            border-radius: 999px;
+            padding: 10px 17px;
+            background: #fff;
+            color: #496078;
+            font: inherit;
+            font-size: 14px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: .2s ease;
+        }
+        .tools-filter:hover { border-color: var(--tools-teal-dark); color: var(--tools-teal-dark); transform: translateY(-1px); }
+        .tools-filter.is-active { border-color: var(--tools-navy-2); background: var(--tools-navy-2); color: #fff; }
+
+        .tools-section-heading { display: flex; align-items: end; justify-content: space-between; gap: 20px; margin: 0 0 18px; }
+        .tools-section-heading h2 { margin: 0; color: var(--tools-ink); font-size: clamp(24px, 3vw, 32px); line-height: 1.2; }
+        .tools-section-heading p { margin: 5px 0 0; color: var(--tools-muted); font-size: 14px; }
+        .tools-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+        .tool-card {
+            display: flex;
+            flex-direction: column;
+            min-width: 0;
+            padding: 22px;
+            border: 1px solid var(--tools-border);
+            border-radius: 18px;
+            background: #fff;
+            box-shadow: 0 7px 20px rgba(15,23,42,.045);
+            transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+        }
+        .tool-card:hover { transform: translateY(-4px); border-color: #a9dcd5; box-shadow: var(--tools-shadow); }
+        .tool-card[hidden] { display: none !important; }
+        .tool-card-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 17px; }
+        .tool-icon {
+            display: grid;
+            place-items: center;
+            width: 54px;
+            height: 54px;
+            flex: 0 0 54px;
+            border-radius: 15px;
+            background: var(--icon-bg, linear-gradient(135deg, #d8f5ed, #dbeafe));
+            color: var(--icon-color, #145d69);
+            font-size: 25px;
+            font-weight: 800;
+            letter-spacing: -.05em;
+        }
+        .tool-category { display: inline-flex; align-items: center; border-radius: 999px; padding: 6px 10px; background: #eff7f6; color: #24786f; font-size: 11px; font-weight: 800; }
+        .tool-card h3 { margin: 0 0 7px; color: var(--tools-ink); font-size: 21px; }
+        .tool-description { min-height: 69px; margin: 0 0 14px; color: #607187; font-size: 14px; }
+        .tool-use { margin: auto 0 17px; padding-top: 13px; border-top: 1px solid #edf1f5; color: #344b63; font-size: 13px; }
+        .tool-use strong { color: var(--tools-ink); }
+        .tool-link { display: inline-flex; align-items: center; justify-content: center; gap: 8px; width: 100%; min-height: 43px; border-radius: 10px; padding: 10px 13px; background: var(--tools-navy-2); color: #fff !important; font-size: 13px; font-weight: 800; transition: background .2s ease; }
+        .tool-link:hover { background: var(--tools-teal-dark); }
+        .tools-empty { display: none; padding: 42px 20px; border: 1px dashed #b9c8d8; border-radius: 16px; background: #fff; color: var(--tools-muted); text-align: center; }
+        .tools-empty.is-visible { display: block; }
+
+        .tools-guide { display: grid; grid-template-columns: 1.15fr .85fr; gap: 24px; margin: 56px 0; padding: clamp(25px, 4vw, 42px); border-radius: 22px; background: linear-gradient(125deg, #173451, #176b70); color: #fff; }
+        .tools-guide h2 { margin: 0 0 12px; color: #fff; font-size: clamp(24px, 3vw, 32px); }
+        .tools-guide p { margin: 0; color: #d8eeee; font-size: 15px; }
+        .tools-guide-list { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; align-content: center; }
+        .tools-guide-step { padding: 13px; border: 1px solid rgba(255,255,255,.18); border-radius: 12px; background: rgba(255,255,255,.08); color: #f1fbfa; font-size: 13px; }
+        .tools-guide-step strong { display: block; margin-bottom: 4px; color: var(--tools-teal); }
+
+        .tools-related { margin: 0 0 58px; }
+        .tools-related h2 { margin: 0 0 17px; color: var(--tools-ink); font-size: 27px; }
+        .tools-related-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 15px; }
+        .tools-related a { display: block; padding: 19px; border: 1px solid var(--tools-border); border-radius: 15px; background: white; color: var(--tools-ink); transition: .2s ease; }
+        .tools-related a:hover { border-color: #9bd8ce; transform: translateY(-2px); }
+        .tools-related strong { display: block; margin-bottom: 5px; font-size: 15px; }
+        .tools-related span { color: var(--tools-muted); font-size: 13px; }
+
+        .tools-footer { margin-top: 55px; padding: 32px 20px; background: var(--tools-navy); color: #d9e3ef; text-align: center; }
+        .tools-footer strong { color: #fff; }
+        .tools-footer p { margin: 7px 0; font-size: 13px; }
+        .tools-footer a { color: var(--tools-teal); }
+
+        @media (max-width: 900px) {
+            .tools-header { min-height: 86px; padding: 13px 22px; }
+            .tools-brand img { width: 145px; }
+            .tools-menu-toggle { display: inline-flex; align-items: center; justify-content: center; }
+            .tools-nav { display: none; position: absolute; top: 100%; left: 0; right: 0; padding: 18px 22px 22px; background: var(--tools-navy); box-shadow: 0 12px 18px rgba(0,0,0,.15); }
+            .tools-nav.is-open { display: flex; flex-direction: column; align-items: stretch; gap: 0; }
+            .tools-nav a { padding: 12px 5px; border-bottom: 1px solid rgba(255,255,255,.1); }
+            .tools-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        }
+        @media (max-width: 650px) {
+            .tools-hero { padding: 65px 18px 78px; }
+            .tools-main { width: min(100% - 26px, 560px); }
+            .tools-search-panel { padding: 13px; border-radius: 15px; }
+            .tools-search-wrap { min-height: 53px; padding: 0 12px; }
+            .tools-search-meta { align-items: flex-start; flex-direction: column; }
+            .tools-categories { justify-content: flex-start; flex-wrap: nowrap; overflow-x: auto; padding: 2px 1px 9px; margin-bottom: 28px; }
+            .tools-filter { flex: 0 0 auto; }
+            .tools-grid { grid-template-columns: 1fr; gap: 13px; }
+            .tool-card { padding: 19px; }
+            .tool-description { min-height: 0; }
+            .tools-section-heading { align-items: flex-start; flex-direction: column; }
+            .tools-guide { grid-template-columns: 1fr; margin: 38px 0; }
+            .tools-guide-list { grid-template-columns: 1fr 1fr; }
+            .tools-related-grid { grid-template-columns: 1fr; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .tools-page *, .tools-page *::before, .tools-page *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+        }
+    </style>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Directorio de herramientas de inteligencia artificial para emprendedores",
+      "description": "Selección de herramientas de IA para asistentes, investigación, diseño, productividad, video y automatización empresarial.",
+      "url": "https://johnnyxavier1995-sketch.github.io/ia-emprende/herramientas.html",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "IA Emprende",
+        "url": "https://johnnyxavier1995-sketch.github.io/ia-emprende/"
+      }
+    }
+    </script>
 </head>
+<body class="tools-page">
 
-<body>
+<header class="tools-header">
+    <a class="tools-brand" href="index.html" aria-label="IA Emprende, inicio">
+        <img src="img/logo.png" alt="IA Emprende - Negocios e Inteligencia Artificial" width="172" height="70">
+    </a>
 
-<header>
-<div class="logo">
-<img src="img/logo.png" alt="IA Emprende">
-</div>
+    <button class="tools-menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="tools-navigation">☰</button>
 
-<nav>
-<ul>
-<li><a href="index.html">Inicio</a></li>
-<li><a href="podcast.html">Podcast</a></li>
-<li><a href="blog.html">Blog</a></li>
-<li><a href="sobre.html">Sobre Nosotros</a></li>
-</ul>
-</nav>
+    <nav class="tools-nav" id="tools-navigation" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="podcast.html">Podcast</a>
+        <a href="blog.html">Blog</a>
+        <a href="herramientas.html" aria-current="page">Herramientas IA</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="sobre.html">Sobre nosotros</a>
+    </nav>
 </header>
 
-<section class="hero">
-<h1>Herramientas de Inteligencia Artificial</h1>
+<main>
+    <section class="tools-hero">
+        <div class="tools-hero-inner">
+            <p class="tools-eyebrow">Recursos para emprender mejor</p>
+            <h1>Encuentra la IA que necesitas para hacer crecer tu negocio</h1>
+            <p>Un directorio práctico de herramientas para crear contenido, investigar, diseñar, producir videos y automatizar tareas de tu emprendimiento.</p>
+            <div class="tools-hero-note"><span aria-hidden="true">✦</span> Herramientas seleccionadas por su utilidad en el trabajo y los negocios</div>
+        </div>
+    </section>
 
-<p>
-Las mejores herramientas para emprendedores y negocios.
-</p>
-</section>
+    <div class="tools-main">
+        <section class="tools-search-panel" aria-label="Buscar herramientas">
+            <label class="tools-search-wrap" for="tool-search">
+                <span class="tools-search-icon" aria-hidden="true">⌕</span>
+                <input id="tool-search" type="search" placeholder="Busca por nombre o por lo que necesitas hacer…" autocomplete="off">
+            </label>
+            <div class="tools-search-meta">
+                <span>Escribe, por ejemplo: “crear imágenes”, “investigar” o “automatizar”.</span>
+                <span id="tools-count" aria-live="polite">14 herramientas disponibles</span>
+            </div>
+        </section>
 
-<section class="blog">
+        <nav class="tools-categories" aria-label="Filtrar por categoría">
+            <button class="tools-filter is-active" type="button" data-filter="all" aria-pressed="true">Todas</button>
+            <button class="tools-filter" type="button" data-filter="asistentes" aria-pressed="false">Asistentes</button>
+            <button class="tools-filter" type="button" data-filter="investigacion" aria-pressed="false">Investigación</button>
+            <button class="tools-filter" type="button" data-filter="diseno" aria-pressed="false">Diseño e imágenes</button>
+            <button class="tools-filter" type="button" data-filter="productividad" aria-pressed="false">Productividad</button>
+            <button class="tools-filter" type="button" data-filter="video-audio" aria-pressed="false">Video y audio</button>
+            <button class="tools-filter" type="button" data-filter="automatizacion" aria-pressed="false">Automatización</button>
+        </nav>
 
-<div class="card">
-<h2>ChatGPT</h2>
-<p>Generación de contenido, ideas y automatización.</p>
-</div>
+        <section aria-labelledby="directory-title">
+            <div class="tools-section-heading">
+                <div>
+                    <h2 id="directory-title">Explora el directorio</h2>
+                    <p>Compara para qué sirve cada herramienta y visita su página oficial.</p>
+                </div>
+            </div>
 
-<div class="card">
-<h2>Claude</h2>
-<p>Asistente avanzado para análisis y redacción.</p>
-</div>
+            <div class="tools-grid" id="tools-grid">
+                <article class="tool-card" data-category="asistentes" data-search="chatgpt openai asistente redaccion ideas contenido archivos texto negocio">
+                    <div class="tool-card-top"><span class="tool-icon" style="--icon-bg:#e2f4ed;--icon-color:#14765b">✳</span><span class="tool-category">Asistentes</span></div>
+                    <h3>ChatGPT</h3>
+                    <p class="tool-description">Asistente para redactar, generar ideas, analizar archivos, preparar borradores y resolver tareas de trabajo.</p>
+                    <p class="tool-use"><strong>Útil para:</strong> contenido, atención inicial, planificación y tareas administrativas.</p>
+                    <a class="tool-link" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">Visitar sitio oficial <span aria-hidden="true">↗</span></a>
+                </article>
 
-<div class="card">
-<h2>Canva AI</h2>
-<p>Diseño gráfico e imágenes con IA.</p>
-</div>
+                <article class="tool-card" data-category="asistentes" data-search="claude anthropic asistente escritura documentos analisis redaccion">
+                    <div class="tool-card-top"><span class="tool-icon" style="--icon-bg:#f8e9dc;--icon-color:#9a542b">C</span><span class="tool-category">Asistentes</span></div>
+                    <h3>Claude</h3>
+                    <p class="tool-description">Asistente de IA orientado a escritura, análisis, trabajo con documentos y apoyo en programación.</p>
+                    <p class="tool-use"><strong>Útil para:</strong> revisar textos, sintetizar documentos y estructurar propuestas.</p>
+                    <a class="tool-link" href="https://claude.ai/" target="_blank" rel="noopener noreferrer">Visitar sitio oficial <span aria-hidden="true">↗</span></a>
+                </article>
 
-<div class="card">
-<h2>Gemini</h2>
-<p>Asistente de IA de Google.</p>
-</div>
+                <article class="tool-card" data-category="asistentes" data-search="gemini google asistente documentos gmail investigacion ideas">
+                    <div class="tool-card-top"><span class="tool-icon" style="--icon-bg:#e5edff;--icon-color:#315ab5">✧</span><span class="tool-category">Asistentes</span></div>
+                    <h3>Gemini</h3>
+                    <p class="tool-description">Asistente de Google para conversar, explorar ideas y trabajar con distintos tipos de información.</p>
+                    <p class="tool-use"><strong>Útil para:</strong> lluvia de ideas, borradores y apoyo en tareas digitales.</p>
+                    <a class="tool-link" href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer">Visitar sitio oficial <span aria-hidden="true">↗</span></a>
+                </article>
 
-</section>
-<footer>
+                <article class="tool-card" data-category="asistentes" data-search="microsoft copilot asistente office word excel powerpoint microsoft 365">
+                    <div class="tool-card-top"><span class="tool-icon" style="--icon-bg:#e2f2ff;--icon-color:#176c9a">✦</span><span class="tool-category">Asistentes</span></div>
+                    <h3>Microsoft Copilot</h3>
+                    <p class="tool-description">Asistente de Microsoft para buscar información, crear contenido y apoyar distintas tareas digitales.</p>
+                    <p class="tool-use"><strong>Útil para:</strong> personas y equipos que trabajan con herramientas Microsoft.</p>
+                    <a class="tool-link" href="https://copilot.microsoft.com/" target="_blank" rel="noopener noreferrer">Visitar sitio oficial <span aria-hidden="true">↗</span></a>
+                </article>
+
+                <article class="tool-card" data-category="investigacion" data-search="perplexity investigacion busqueda web fuentes respuestas informacion investigar mercado">
+                    <div class="tool-card-top"><span class="tool-icon" style="--icon-bg:#ddf5f3;--icon-color:#087b78">P</span><span class="tool-category">Investigación</span></div>
+                    <h3>Perplexity</h3>
+                    <p class="tool-description">Motor de respuestas que ayuda a investigar temas en la web y consultar las fuentes utilizadas.</p>
+                    <p class="tool-use"><strong>Útil para:</strong> investigación inicial, tendencias y análisis exploratorio de mercados.</p>
+                    <a class="tool-link" href="https://www.perplexity.ai/" target="_blank" rel="noopener noreferrer">Visitar sitio oficial <span aria-hidden="true">↗</span></a>
+                </article>
+
+                <article class="tool-card" data-category="diseno" data-search="canva canva ai diseno grafico publicaciones redes sociales presentaciones imagenes">
+                    <div class="tool-card-top"><span class="tool-icon" style="--icon-bg:linear-gradient(135deg,#d8f2ff,#f3ddff);--icon-color:#6544a5">Ca</span><span class="tool-category">Diseño e imágenes</span></div>
+                    <h3>Canva</h3>
+                    <p class="tool-description">Plataforma de diseño con funciones de IA para crear piezas visuales, presentaciones y contenido.</p>
+                    <p class="tool-use"><strong>Útil para:</strong> publicaciones, catálogos, presentaciones y material comercial.</p>
+                    <a class="tool-link" href="https://www.canva.com/" target="_blank" rel="noopener noreferrer">Visitar sitio oficial <span aria-hidden="true">↗</span></a>
+                </article>
+
+                <article class="tool-card" data-category="diseno" data-search="adobe firefly imagenes generativas diseño creatividad imagen editar recursos visuales">
+                    <div class="tool-card-top"><span class="tool-icon" style="--icon-bg:#fce5e5;--icon-color:#ad3434">F</span><span class="tool-category">Diseño e imágenes</span></div>
+                    <h3>Adobe Firefly</h3>
+                    <p class="tool-description">Herramientas generativas de Adobe para crear y editar recursos visuales mediante instrucciones.</p>
+                    <p class="tool-use"><strong>Útil para:</strong> conceptos visuales, piezas creativas y materiales de marketing.</p>
+                    <a class="tool-link" href="https://firefly.adobe.com/" target="_blank" rel="noopener noreferrer">Visitar sitio oficial <span aria-hidden="true">↗</span></a>
+                </article>
+
+                <article class="tool-card" data-category="diseno" data-search="midjourney generar imagenes arte ilustraciones visuales diseño creativo">
+                    <div class="tool-card-top"><span class="tool-icon" style="--icon-bg:#e9e9ee;--icon-color:#343947">M</span><span class="tool-category">Diseño e imágenes</span></div>
+                    <h3>Midjourney</h3>
+                    <p class="tool-description">Herramienta de generación de imágenes mediante instrucciones de texto y referencias visuales.</p>
+                    <p class="tool-use"><strong>Útil para:</strong> explorar estilos, conceptos gráficos e imágenes creativas.</p>
+                    <a class="tool-link" href="https://www.midjourney.com/" target="_blank" rel="noopener noreferrer">Visitar sitio oficial <span aria-hidden="true">↗</span></a>
+                </article>
+
+                <article class="tool-card" data-category="productividad" data-search="gamma presentaciones documentos paginas propuestas diapositivas productividad">
+                    <div class="tool-card-top"><span class="tool-icon" style="--icon-bg:#eee6ff;--icon-color:#6842a5">G</span><span class="tool-category">Productividad</span></div>
+                    <h3>Gamma</h3>
+                    <p class="tool-description">Ayuda a transformar ideas y textos en presentaciones, documentos y páginas visuales.</p>
+                    <p class="tool-use"><strong>Útil para:</strong> propuestas comerciales, presentaciones y materiales explicativos.</p>
+                    <a class="tool-link" href="https://gamma.app/" target="_blank" rel="noopener noreferrer">Visitar sitio oficial <span aria-hidden="true">↗</span></a>
+                </article>
+
+                <article class="tool-card" data-category="productividad" data-search="notion ai notas documentos proyectos organizar tareas productividad equipo conocimiento">
+                    <div class="tool-card-top"><span class="tool-icon" style="--icon-bg:#edf0f3;--icon-color:#283344">N</span><span class="tool-category">Productividad</span></div>
+                    <h3>Notion</h3>
+                    <p class="tool-description">Espacio de trabajo para organizar documentos, proyectos, tareas y conocimiento, con funciones de IA.</p>
+                    <p class="tool-use"><strong>Útil para:</strong> organizar procesos, proyectos y documentación de un equipo.</p>
+                    <a class="tool-link" href="https://www.notion.com/product/ai" target="_blank" rel="noopener noreferrer">Visitar sitio oficial <span aria-hidden="true">↗</span></a>
+                </article>
+
+                <article class="tool-card" data-category="video-audio" data-search="capcut video editar videos subtitulos redes sociales reels contenido audiovisual">
+                    <div class="tool-card-top"><span class="tool-icon" style="--icon-bg:#e8edf3;--icon-color:#1f2937">▶</span><span class="tool-category">Video y audio</span></div>
+                    <h3>CapCut</h3>
+                    <p class="tool-description">Editor de video con funciones asistidas por IA para producir y adaptar contenido audiovisual.</p>
+                    <p class="tool-use"><strong>Útil para:</strong> videos cortos, demostraciones de productos y redes sociales.</p>
+                    <a class="tool-link" href="https://www.capcut.com/" target="_blank" rel="noopener noreferrer">Visitar sitio oficial <span aria-hidden="true">↗</span></a>
+                </article>
+
+                <article class="tool-card" data-category="video-audio" data-search="elevenlabs voz audio narracion locucion texto voz doblaje">
+                    <div class="tool-card-top"><span class="tool-icon" style="--icon-bg:#eee9ff;--icon-color:#6349a3">11</span><span class="tool-category">Video y audio</span></div>
+                    <h3>ElevenLabs</h3>
+                    <p class="tool-description">Plataforma de IA de voz para generar locuciones, trabajar con audio y crear experiencias de voz.</p>
+                    <p class="tool-use"><strong>Útil para:</strong> narraciones, videos explicativos y producción de audio.</p>
+                    <a class="tool-link" href="https://elevenlabs.io/" target="_blank" rel="noopener noreferrer">Visitar sitio oficial <span aria-hidden="true">↗</span></a>
+                </article>
+
+                <article class="tool-card" data-category="automatizacion" data-search="make automatizacion flujos procesos conectar aplicaciones tareas repetitivas">
+                    <div class="tool-card-top"><span class="tool-icon" style="--icon-bg:#e8e5ff;--icon-color:#5140a0">M</span><span class="tool-category">Automatización</span></div>
+                    <h3>Make</h3>
+                    <p class="tool-description">Plataforma visual para conectar aplicaciones y diseñar flujos de trabajo automatizados.</p>
+                    <p class="tool-use"><strong>Útil para:</strong> transferir datos, enviar notificaciones y coordinar tareas repetitivas.</p>
+                    <a class="tool-link" href="https://www.make.com/" target="_blank" rel="noopener noreferrer">Visitar sitio oficial <span aria-hidden="true">↗</span></a>
+                </article>
+
+                <article class="tool-card" data-category="automatizacion" data-search="zapier automatizar aplicaciones integraciones flujos tareas formularios correo">
+                    <div class="tool-card-top"><span class="tool-icon" style="--icon-bg:#fff0dd;--icon-color:#b65b19">Z</span><span class="tool-category">Automatización</span></div>
+                    <h3>Zapier</h3>
+                    <p class="tool-description">Servicio para conectar aplicaciones y automatizar acciones entre distintas herramientas digitales.</p>
+                    <p class="tool-use"><strong>Útil para:</strong> conectar formularios, hojas de cálculo, correo y sistemas de trabajo.</p>
+                    <a class="tool-link" href="https://zapier.com/" target="_blank" rel="noopener noreferrer">Visitar sitio oficial <span aria-hidden="true">↗</span></a>
+                </article>
+            </div>
+
+            <div class="tools-empty" id="tools-empty" role="status">
+                <strong>No encontramos herramientas con esa búsqueda.</strong>
+                <p>Prueba con otro nombre o selecciona una categoría diferente.</p>
+            </div>
+        </section>
+
+        <section class="tools-guide" aria-labelledby="choose-tool-title">
+            <div>
+                <h2 id="choose-tool-title">¿Cómo elegir la herramienta adecuada?</h2>
+                <p>No necesitas contratar muchas plataformas al mismo tiempo. Empieza por una tarea concreta, prueba una herramienta y evalúa si realmente mejora tu proceso antes de incorporar otra.</p>
+            </div>
+            <div class="tools-guide-list">
+                <div class="tools-guide-step"><strong>01 · Define</strong>Identifica la tarea que quieres resolver.</div>
+                <div class="tools-guide-step"><strong>02 · Compara</strong>Revisa funciones, límites y condiciones.</div>
+                <div class="tools-guide-step"><strong>03 · Prueba</strong>Empieza con un caso pequeño y medible.</div>
+                <div class="tools-guide-step"><strong>04 · Evalúa</strong>Comprueba tiempo, calidad y costo total.</div>
+            </div>
+        </section>
+
+        <section class="tools-related" aria-labelledby="related-title">
+            <h2 id="related-title">Aprende a aplicar estas herramientas</h2>
+            <div class="tools-related-grid">
+                <a href="articulo-chatgpt.html"><strong>Cómo ganar dinero con ChatGPT ↗</strong><span>Ideas para convertir tus habilidades en servicios.</span></a>
+                <a href="articulo-herramientas-gratuitas.html"><strong>10 herramientas IA gratuitas ↗</strong><span>Conoce opciones para empezar y experimentar.</span></a>
+                <a href="articulo-productividad-ia.html"><strong>IA para aumentar la productividad ↗</strong><span>Aplicaciones prácticas para negocios y equipos.</span></a>
+            </div>
+        </section>
+
+        <p style="max-width:850px;margin:0 auto 38px;color:#718096;font-size:12px;text-align:center;">
+            Este directorio es una selección informativa de IA Emprende, no un ranking ni una recomendación comercial. Las funciones, disponibilidad, precios y condiciones de cada servicio pueden cambiar. Consulta siempre la página oficial antes de registrarte o contratar un plan y evita compartir información confidencial sin revisar sus políticas de privacidad.
+        </p>
+    </div>
+</main>
+
+<footer class="tools-footer">
+    <strong>IA Emprende</strong>
+    <p>Inteligencia Artificial + Negocios + Productividad</p>
+    <p><a href="index.html">Inicio</a> · <a href="blog.html">Blog</a> · <a href="contacto.html">Contacto</a></p>
     <p>© 2026 IA Emprende | Todos los derechos reservados</p>
 </footer>
+
+<script>
+(function () {
+    const searchInput = document.getElementById('tool-search');
+    const filterButtons = Array.from(document.querySelectorAll('.tools-filter'));
+    const cards = Array.from(document.querySelectorAll('.tool-card'));
+    const countLabel = document.getElementById('tools-count');
+    const emptyMessage = document.getElementById('tools-empty');
+    const menuButton = document.querySelector('.tools-menu-toggle');
+    const navigation = document.getElementById('tools-navigation');
+    let activeCategory = 'all';
+
+    function applyFilters() {
+        const term = searchInput.value.trim().toLocaleLowerCase('es');
+        let visible = 0;
+
+        cards.forEach(function (card) {
+            const categoryMatches = activeCategory === 'all' || card.dataset.category === activeCategory;
+            const searchable = (card.innerText + ' ' + (card.dataset.search || '')).toLocaleLowerCase('es');
+            const textMatches = !term || searchable.includes(term);
+            const show = categoryMatches && textMatches;
+            card.hidden = !show;
+            if (show) visible++;
+        });
+
+        countLabel.textContent = visible + (visible === 1 ? ' herramienta disponible' : ' herramientas disponibles');
+        emptyMessage.classList.toggle('is-visible', visible === 0);
+    }
+
+    searchInput.addEventListener('input', applyFilters);
+
+    filterButtons.forEach(function (button) {
+        button.addEventListener('click', function () {
+            activeCategory = button.dataset.filter;
+            filterButtons.forEach(function (item) {
+                const selected = item === button;
+                item.classList.toggle('is-active', selected);
+                item.setAttribute('aria-pressed', String(selected));
+            });
+            applyFilters();
+        });
+    });
+
+    menuButton.addEventListener('click', function () {
+        const isOpen = navigation.classList.toggle('is-open');
+        menuButton.setAttribute('aria-expanded', String(isOpen));
+        menuButton.setAttribute('aria-label', isOpen ? 'Cerrar menú' : 'Abrir menú');
+        menuButton.textContent = isOpen ? '×' : '☰';
+    });
+
+    navigation.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', function () {
+            navigation.classList.remove('is-open');
+            menuButton.setAttribute('aria-expanded', 'false');
+            menuButton.setAttribute('aria-label', 'Abrir menú');
+            menuButton.textContent = '☰';
+        });
+    });
+
+    applyFilters();
+})();
+</script>
 
 </body>
 </html>
